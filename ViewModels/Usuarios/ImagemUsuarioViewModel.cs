@@ -11,7 +11,7 @@ namespace AppRpgEtec.ViewModels.Usuarios
     public class ImagemUsuarioViewModel : BaseViewModel
     {
         private UsuarioService uService;
-        private static string conexaoAzureStorage = "";
+        private static string conexaoAzureStorage = "DefaultEndpointsProtocol=https;AccountName=pam2hasmiguel;AccountKey=RVdJo4+VmzsPnm9EwaSPE6mDm5eUfUSrsYFcaZI+s54bpfOUXZS1YUDdL7cIAIMsdzgCrDKCgozA+AStxjffBQ==;EndpointSuffix=core.windows.net";
         private static string container = "arquivos";
 
         public ImagemUsuarioViewModel()
@@ -22,6 +22,8 @@ namespace AppRpgEtec.ViewModels.Usuarios
             FotografarCommand = new Command(Fotografar);
             SalvarImagemCommand = new Command(SalvarImagemAzure);
             AbrirGaleriaCommand = new Command(AbrirGaleria);
+
+            CarregarUsuarioAzure();
         }
 
         public ICommand FotografarCommand { get; }
@@ -131,6 +133,38 @@ namespace AppRpgEtec.ViewModels.Usuarios
             catch (Exception ex)
             {
                 await Application.Current.MainPage.DisplayAlert("Ops", ex.Message + "Detalhes: " + ex.InnerException, "Ok");
+            }
+        }
+        public async void CarregarUsuarioAzure()
+        {
+            try
+            {
+                int usuarioId = Preferences.Get("UsuarioId", 0);
+                string filename = $"{usuarioId}.jpg";
+                var blobClient = new BlobClient(
+                    conexaoAzureStorage,
+                    container,
+                    filename);
+
+                if (blobClient.Exists())
+                {
+                    byte[] fileBytes;
+
+                    using (MemoryStream ms = new MemoryStream())
+                    {
+                        blobClient.OpenRead().CopyTo(ms);
+                        fileBytes = ms.ToArray();
+                    }
+
+                    Foto = fileBytes;
+                }
+            }
+            catch (Exception ex)
+            {
+                await Application.Current.MainPage.DisplayAlert(
+                    "Ops",
+                    ex.Message + " Detalhes: " + ex.InnerException,
+                    "Ok");
             }
         }
     }

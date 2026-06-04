@@ -1,4 +1,4 @@
-<api type="debug" assembly-name="AppRpgEtec" mvid="3912885ae99c4659a16b982723ea8892">
+<api type="debug" assembly-name="AppRpgEtec" mvid="2862aa3830a14cd9834df82665fe41de">
   <java-to-managed>
     <entry java-name="crc648cace2d65dd9830e/MainActivity" managed-name="AppRpgEtec.MainActivity, AppRpgEtec" managed-type-token-id="33554444" />
     <entry java-name="crc648cace2d65dd9830e/MainApplication" managed-name="AppRpgEtec.MainApplication, AppRpgEtec" managed-type-token-id="33554445" />
