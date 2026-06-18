@@ -18,6 +18,7 @@ build_property.ProjectTypeGuids =
 build_property.InvariantGlobalization = false
 build_property.PlatformNeutralAssembly = 
 build_property.EnforceExtendedAnalyzerRules = 
+build_property.EntryPointFilePath = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = AppRpgEtec
 build_property.ProjectDir = D:\Miguel 3DS\PAM\RealOficial\AppRpgEtec\AppRpgEtec\
@@ -106,11 +107,11 @@ build_metadata.AdditionalFiles.NoWarn =
 build_metadata.AdditionalFiles.EnableDiagnostics = 
 build_metadata.AdditionalFiles.LineInfo = 
 
-[D:/Miguel 3DS/PAM/RealOficial/AppRpgEtec/AppRpgEtec/Views/Disputas/ListagemDisputasView.xaml]
+[D:/Miguel 3DS/PAM/RealOficial/AppRpgEtec/AppRpgEtec/Views/Disputas/ListagemView.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
-build_metadata.AdditionalFiles.ManifestResourceName = AppRpgEtec.Views.Disputas.ListagemDisputasView.xaml
-build_metadata.AdditionalFiles.TargetPath = Views\Disputas\ListagemDisputasView.xaml
-build_metadata.AdditionalFiles.RelativePath = Views\Disputas\ListagemDisputasView.xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppRpgEtec.Views.Disputas.ListagemView.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\Disputas\ListagemView.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\Disputas\ListagemView.xaml
 build_metadata.AdditionalFiles.Inflator = Runtime
 build_metadata.AdditionalFiles.NoWarn = 
 build_metadata.AdditionalFiles.EnableDiagnostics = 

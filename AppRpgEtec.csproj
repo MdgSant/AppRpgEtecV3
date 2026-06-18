@@ -74,7 +74,7 @@
 	  <MauiXaml Update="Views\Armas\ListagemView.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>
-	  <MauiXaml Update="Views\Disputas\ListagemDisputasView.xaml">
+	  <MauiXaml Update="Views\Disputas\ListagemView.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>
 	  <MauiXaml Update="Views\Personagens\CadastroPersonagemView.xaml">

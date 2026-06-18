@@ -46,7 +46,7 @@
     <ShellContent Title="Personagens" Icon="pablo.jpg"
               ContentTemplate="{DataTemplate viewsPersonagens:ListagemView}"/>
     <ShellContent Title="Disputas" Icon="maciota.jpg"
-              ContentTemplate="{DataTemplate viewsDisputas:ListagemDisputasView}"/>
+              ContentTemplate="{DataTemplate viewsDisputas:ListagemView}"/>
     <Tab Title="Info" Route="info" Icon="placamae.jpg">
             <ShellContent Title="Usuário" Route="usuario" ContentTemplate="{DataTemplate viewsUsuarios:ImagemUsuarioView}"/>
         
